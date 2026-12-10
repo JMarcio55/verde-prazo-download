@@ -13,7 +13,8 @@ Na primeira ativação o celular precisa estar com internet. Depois, o app funci
 
 ## Mensalidade
 
-R$ 49,90 por mês. O pagamento é feito por Pix. Sem chave válida ou com a mensalidade vencida, o app fica bloqueado.
+R$ 49,90 por mês. O pagamento é feito por Pix. 
+Sem chave válida ou com a mensalidade vencida, o app fica bloqueado.
 
 ## Dúvidas
 
